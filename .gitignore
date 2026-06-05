@@ -1,32 +1,29 @@
-# Dependencies
-node_modules/
-*/node_modules/
 
 # Build outputs
-dist/
-build/
-*/dist/
-*/build/
-
-# Environment
-.env
-.env.local
-.env.*.local
-*.log
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
 # Database
+# Dependencies
+# Environment
+# IDE
+# OS
+# Temp files
 *.db
 *.db-journal
-
-# Temp files
+*.log
+*.swo
+*.swp
+*/build/
+*/dist/
+*/node_modules/
+.DS_Store
+.env
+.env.*.local
+.env.local
+.idea/
+.vscode/
 .workbuddy/
+Thumbs.db
+build/
+dist/
+node_modules/
+node_modules/\ndist/\nbuild/\nrelease/\n.env\n*.db\n*.db-journal
+release/
